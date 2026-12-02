@@ -1,10 +1,265 @@
 {
-  "lastUpdated": "2026-12-02T12:17:33+09:00",
+  "lastUpdated": "2026-12-02T15:15:11+09:00",
   "date": "2026-12-02",
-  "totalRaw": 29,
+  "totalRaw": 53,
   "disclosures": [
     {
       "id": "d0001",
+      "time": "15:15",
+      "code": "8214",
+      "company": "ＡＯＫＩ　ＨＤ",
+      "title": "業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590494.pdf",
+      "market": "東",
+      "category": "不祥事",
+      "importance": "高",
+      "summary": "ＡＯＫＩ　ＨＤ - 業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ",
+      "earnings": null,
+      "sentiment": "negative",
+      "analysis": "不正行為の発覚は株価への打撃が大きい。調査の進展状況と経営責任の明確化、再発防止策に注目。"
+    },
+    {
+      "id": "d0002",
+      "time": "15:00",
+      "code": "1820",
+      "company": "西松建",
+      "title": "（訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)」の一部訂正について",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590776.pdf",
+      "market": "東",
+      "category": "決算",
+      "importance": "高",
+      "summary": "西松建 - （訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕(連結)」の一部訂正について",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": ""
+    },
+    {
+      "id": "d0003",
+      "time": "15:00",
+      "code": "1941",
+      "company": "中電工",
+      "title": "自己株式の公開買付けの結果及び取得終了に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201589531.pdf",
+      "market": "東",
+      "category": "M&A・組織再編",
+      "importance": "高",
+      "summary": "中電工 - 自己株式の公開買付けの結果及び取得終了に関するお知らせ",
+      "earnings": null,
+      "sentiment": "positive",
+      "analysis": "公開買付けの発表は株価にプレミアムが乗る材料。買付価格と条件を確認すべき。"
+    },
+    {
+      "id": "d0004",
+      "time": "15:00",
+      "code": "4471",
+      "company": "三洋化成",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590692.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "三洋化成 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0005",
+      "time": "15:00",
+      "code": "7562",
+      "company": "安楽亭",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf",
+      "market": "東",
+      "category": "不祥事",
+      "importance": "高",
+      "summary": "安楽亭 - 不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "earnings": null,
+      "sentiment": "negative",
+      "analysis": "不正行為の発覚は株価への打撃が大きい。調査の進展状況と経営責任の明確化、再発防止策に注目。"
+    },
+    {
+      "id": "d0006",
+      "time": "15:00",
+      "code": "9048",
+      "company": "名鉄",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201590277.pdf",
+      "market": "東名",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "名鉄 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0007",
+      "time": "14:30",
+      "code": "2810",
+      "company": "ハウス食Ｇ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590421.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "ハウス食Ｇ - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0008",
+      "time": "14:30",
+      "code": "8600",
+      "company": "トモニＨＤ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261130588499.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "トモニＨＤ - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0009",
+      "time": "14:00",
+      "code": "1965",
+      "company": "テクノ菱和",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201590265.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "テクノ菱和 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0010",
+      "time": "14:00",
+      "code": "3176",
+      "company": "三洋貿易",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201589828.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "三洋貿易 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0011",
+      "time": "14:00",
+      "code": "4189",
+      "company": "ＫＨネオケム",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590586.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "ＫＨネオケム - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0012",
+      "time": "14:00",
+      "code": "8511",
+      "company": "日証金",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590645.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "日証金 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0013",
+      "time": "14:00",
+      "code": "8946",
+      "company": "エイシアンスター",
+      "title": "暗号資産BNBを活用した株主優待制度の詳細決定に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590658.pdf",
+      "market": "東",
+      "category": "その他",
+      "importance": "中",
+      "summary": "エイシアンスター - 暗号資産BNBを活用した株主優待制度の詳細決定に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": ""
+    },
+    {
+      "id": "d0014",
+      "time": "14:00",
+      "code": "9531",
+      "company": "東瓦斯",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590401.pdf",
+      "market": "東名",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "東瓦斯 - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0015",
+      "time": "14:00",
+      "code": "9823",
+      "company": "マミーマートＨＤ",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590592.pdf",
+      "market": "東",
+      "category": "決算",
+      "importance": "高",
+      "summary": "マミーマートＨＤ - （訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": ""
+    },
+    {
+      "id": "d0016",
+      "time": "13:00",
+      "code": "6101",
+      "company": "ツガミ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261201589738.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "ツガミ - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0017",
+      "time": "13:00",
+      "code": "6440",
+      "company": "ＪＵＫＩ",
+      "title": "自己株式の取得状況に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261202590519.pdf",
+      "market": "東",
+      "category": "自社株買い",
+      "importance": "中",
+      "summary": "ＪＵＫＩ - 自己株式の取得状況に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
+    },
+    {
+      "id": "d0018",
       "time": "12:00",
       "code": "1326",
       "company": "ＳＰＤＲゴール",
@@ -23,7 +278,7 @@
       "analysis": ""
     },
     {
-      "id": "d0002",
+      "id": "d0019",
       "time": "12:00",
       "code": "3675",
       "company": "クロスマーケティング",
@@ -38,7 +293,7 @@
       "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
     },
     {
-      "id": "d0003",
+      "id": "d0020",
       "time": "12:00",
       "code": "3825",
       "company": "ＲＥＭＩＸ",
@@ -53,7 +308,7 @@
       "analysis": "有価証券や棚卸資産の評価損は資産価値の目減りを示す。今後の追加損失リスクにも留意が必要。"
     },
     {
-      "id": "d0004",
+      "id": "d0021",
       "time": "12:00",
       "code": "4116",
       "company": "大日精化",
@@ -68,7 +323,7 @@
       "analysis": ""
     },
     {
-      "id": "d0005",
+      "id": "d0022",
       "time": "11:30",
       "code": "3672",
       "company": "オルトプラスＨＤ",
@@ -83,7 +338,7 @@
       "analysis": ""
     },
     {
-      "id": "d0006",
+      "id": "d0023",
       "time": "11:30",
       "code": "4397",
       "company": "Ｇ－チームスピリット",
@@ -98,7 +353,7 @@
       "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
     },
     {
-      "id": "d0007",
+      "id": "d0024",
       "time": "11:00",
       "code": "4202",
       "company": "ダイセル",
@@ -113,7 +368,7 @@
       "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
     },
     {
-      "id": "d0008",
+      "id": "d0025",
       "time": "11:00",
       "code": "6098",
       "company": "リクルートＨＤ",
@@ -128,7 +383,7 @@
       "analysis": ""
     },
     {
-      "id": "d0009",
+      "id": "d0026",
       "time": "11:00",
       "code": "7516",
       "company": "コーナン商",
@@ -143,7 +398,7 @@
       "analysis": "毎月の自己株式取得状況の定期開示（金商法に基づく開示義務）。新規買付計画ではなく、既決定枠の進捗報告。取得実績数量と残枠の消化ペースを確認。"
     },
     {
-      "id": "d0010",
+      "id": "d0027",
       "time": "11:00",
       "code": "9220",
       "company": "エフビー介護サービス",
@@ -158,7 +413,7 @@
       "analysis": "決算説明資料には業績の詳細分析や今後の見通しが含まれる。セグメント別の動向と経営計画の進捗に注目。"
     },
     {
-      "id": "d0011",
+      "id": "d0028",
       "time": "10:30",
       "code": "4063",
       "company": "信越化",
@@ -173,7 +428,7 @@
       "analysis": ""
     },
     {
-      "id": "d0012",
+      "id": "d0029",
       "time": "10:30",
       "code": "7981",
       "company": "タカラスタン",
@@ -188,7 +443,7 @@
       "analysis": ""
     },
     {
-      "id": "d0013",
+      "id": "d0030",
       "time": "10:00",
       "code": "5039",
       "company": "Ａ－キットアライブ",
@@ -203,7 +458,7 @@
       "analysis": ""
     },
     {
-      "id": "d0014",
+      "id": "d0031",
       "time": "10:00",
       "code": "7953",
       "company": "菊水化学工業",
@@ -218,7 +473,7 @@
       "analysis": ""
     },
     {
-      "id": "d0015",
+      "id": "d0032",
       "time": "09:30",
       "code": "6570",
       "company": "共和コーポレーション",
@@ -233,7 +488,7 @@
       "analysis": "支配株主に関する開示は少数株主保護の観点から重要。利益相反の有無を確認すべき。"
     },
     {
-      "id": "d0016",
+      "id": "d0033",
       "time": "08:30",
       "code": "6155",
       "company": "高松機械",
