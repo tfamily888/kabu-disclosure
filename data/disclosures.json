@@ -1,6 +1,52 @@
 {
-  "lastUpdated": "2026-12-16T11:30:33+09:00",
+  "lastUpdated": "2026-12-16T12:59:19+09:00",
   "date": "2026-12-16",
-  "totalRaw": 11,
-  "disclosures": []
+  "totalRaw": 20,
+  "disclosures": [
+    {
+      "id": "d0001",
+      "time": "12:00",
+      "code": "3045",
+      "company": "カワサキ",
+      "title": "代表取締役の異動に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597556.pdf",
+      "market": "東",
+      "category": "その他",
+      "importance": "中",
+      "summary": "カワサキ - 代表取締役の異動に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "代表取締役の交代は経営方針の変化につながる可能性がある。後任の経歴と経営ビジョンに注目。"
+    },
+    {
+      "id": "d0002",
+      "time": "12:00",
+      "code": "5616",
+      "company": "Ｇ－雨風太陽",
+      "title": "株主優待制度の一部変更に関するお知らせ",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597496.pdf",
+      "market": "東",
+      "category": "その他",
+      "importance": "中",
+      "summary": "Ｇ－雨風太陽 - 株主優待制度の一部変更に関するお知らせ",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": ""
+    },
+    {
+      "id": "d0003",
+      "time": "12:00",
+      "code": "9425",
+      "company": "ＲｅＹｕｕＪａｐａｎ",
+      "title": "2026年10月期 通期決算説明資料",
+      "pdfUrl": "https://www.release.tdnet.info/inbs/140120261216597470.pdf",
+      "market": "東",
+      "category": "その他",
+      "importance": "中",
+      "summary": "ＲｅＹｕｕＪａｐａｎ - 2026年10月期 通期決算説明資料",
+      "earnings": null,
+      "sentiment": "neutral",
+      "analysis": "決算説明資料には業績の詳細分析や今後の見通しが含まれる。セグメント別の動向と経営計画の進捗に注目。"
+    }
+  ]
 }
